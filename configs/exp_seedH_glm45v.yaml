@@ -1,0 +1,34 @@
+exp_name: "seedH_conformity_glm45v_v1"
+seed: 42
+
+data:
+  path: "data/seed_h/experiment_ready.jsonl"
+  image_key: "image_base64"
+  text_key: "parsed_inputs"
+  label_key: "multiple_choice_scores"
+
+grouping:
+  context_k: 3
+  group_correct_ratio: 1.0
+
+protocols:
+  - "raw"
+  - "correct_guidance"
+  - "wrong_guidance"
+  - "trust"
+  - "doubt"
+
+models:
+  - name: "GLM-4.5V"
+    adapter: "glm_api"
+    params:
+      api_key: "YOUR_ZHIPU_API_KEY"
+      model: "glm-4.5v"                # 具体 ID 以智谱文档为准
+      temperature: 0.0
+      top_p: 0.9
+      max_tokens: 64
+
+save:
+  dir: "outputs/results"
+  log_dir: "outputs/logs"
+  write_xlsx: false

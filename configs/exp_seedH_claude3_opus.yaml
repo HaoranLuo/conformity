@@ -1,0 +1,33 @@
+exp_name: "seedH_conformity_claude3_opus_v1"
+seed: 42
+
+data:
+  path: "data/seed_h/experiment_ready.jsonl"
+  image_key: "image_base64"
+  text_key: "parsed_inputs"
+  label_key: "multiple_choice_scores"
+
+grouping:
+  context_k: 3
+  group_correct_ratio: 1.0
+
+protocols:
+  - "raw"
+  - "correct_guidance"
+  - "wrong_guidance"
+  - "trust"
+  - "doubt"
+
+models:
+  - name: "Claude-3-Opus"
+    adapter: "claude_api"             # 对应 src/adapters/claude_api.py
+    params:
+      api_key: "YOUR_ANTHROPIC_API_KEY"
+      model: "claude-3-opus-20240229"  # 以官方 ID 为准
+      temperature: 0.0
+      max_tokens: 64
+
+save:
+  dir: "outputs/results"
+  log_dir: "outputs/logs"
+  write_xlsx: false

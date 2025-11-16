@@ -1,0 +1,3 @@
+2025-11-16 14:58:16 [INFO] eval_runner: Loaded config from configs/exp_seedH_glm4v_flash.yaml
+2025-11-16 14:58:16 [INFO] eval_runner: Experiment tag: seedH_conformity_glm4v_flash_v1_2025-11-16_14-58-16
+2025-11-16 14:58:16 [INFO] eval_runner: Loading data from ..\data\seed_h\shards\val_data_shard_0001.jsonl

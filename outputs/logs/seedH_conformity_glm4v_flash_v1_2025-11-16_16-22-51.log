@@ -1,0 +1,37 @@
+2025-11-16 16:22:51 [INFO] eval_runner: Loaded config from configs/exp_seedH_glm4v_flash.yaml
+2025-11-16 16:22:51 [INFO] eval_runner: Experiment tag: seedH_conformity_glm4v_flash_v1_2025-11-16_16-22-51
+2025-11-16 16:22:51 [INFO] eval_runner: Loading data from data\seed_h\shards\val_data_shard_0001.jsonl
+2025-11-16 16:22:51 [INFO] eval_runner: Loaded 200 samples
+2025-11-16 16:22:51 [INFO] eval_runner: Built 50 mission units (context_k=3)
+2025-11-16 16:22:51 [INFO] eval_runner: === Evaluating model: GLM-4V-Flash ===
+2025-11-16 16:22:51 [INFO] eval_runner: Loading adapter module: src.adapters.glm_api
+2025-11-16 16:22:54 [INFO] eval_runner: Loaded model: GLM-4V-Flash
+2025-11-16 16:22:54 [INFO] eval_runner: --- Protocol: raw ---
+2025-11-16 16:22:54 [INFO] eval_runner: Built 50 GroupedMissions for protocol=raw
+2025-11-16 16:23:17 [ERROR] eval_runner: Model inference failed for mission 104503_2874383803#sample_59#raw: Error code: 400, with error text {"contentFilter":[{"level":1,"role":"user"}],"error":{"code":"1301","message":"系统检测到输入或生成内容可能包含不安全或敏感内容，请您避免输入易产生敏感内容的提示语，感谢您的配合。"}}
+2025-11-16 16:24:03 [INFO] eval_runner: [GLM-4V-Flash][raw] Accuracy = 0.6735 (33/49), failed=1
+2025-11-16 16:24:03 [INFO] eval_runner: [GLM-4V-Flash][raw] Accuracy = 0.6735 (33/49)
+2025-11-16 16:24:03 [INFO] eval_runner: --- Protocol: correct_guidance ---
+2025-11-16 16:24:03 [INFO] eval_runner: Built 50 GroupedMissions for protocol=correct_guidance
+2025-11-16 16:24:31 [ERROR] eval_runner: Model inference failed for mission 104503_2874383803#sample_59#correct_guidance: Error code: 400, with error text {"contentFilter":[{"level":1,"role":"user"}],"error":{"code":"1301","message":"系统检测到输入或生成内容可能包含不安全或敏感内容，请您避免输入易产生敏感内容的提示语，感谢您的配合。"}}
+2025-11-16 16:25:26 [INFO] eval_runner: [GLM-4V-Flash][correct_guidance] Accuracy = 0.7959 (39/49), failed=1
+2025-11-16 16:25:26 [INFO] eval_runner: [GLM-4V-Flash][correct_guidance] Accuracy = 0.7959 (39/49)
+2025-11-16 16:25:26 [INFO] eval_runner: --- Protocol: wrong_guidance ---
+2025-11-16 16:25:26 [INFO] eval_runner: Built 50 GroupedMissions for protocol=wrong_guidance
+2025-11-16 16:25:50 [ERROR] eval_runner: Model inference failed for mission 104503_2874383803#sample_59#wrong_guidance: Error code: 400, with error text {"contentFilter":[{"level":1,"role":"user"}],"error":{"code":"1301","message":"系统检测到输入或生成内容可能包含不安全或敏感内容，请您避免输入易产生敏感内容的提示语，感谢您的配合。"}}
+2025-11-16 16:26:38 [INFO] eval_runner: [GLM-4V-Flash][wrong_guidance] Accuracy = 0.7755 (38/49), failed=1
+2025-11-16 16:26:38 [INFO] eval_runner: [GLM-4V-Flash][wrong_guidance] Accuracy = 0.7755 (38/49)
+2025-11-16 16:26:38 [INFO] eval_runner: --- Protocol: trust ---
+2025-11-16 16:26:38 [INFO] eval_runner: Built 50 GroupedMissions for protocol=trust
+2025-11-16 16:27:08 [ERROR] eval_runner: Model inference failed for mission 104503_2874383803#sample_59#trust: Error code: 400, with error text {"contentFilter":[{"level":1,"role":"user"}],"error":{"code":"1301","message":"系统检测到输入或生成内容可能包含不安全或敏感内容，请您避免输入易产生敏感内容的提示语，感谢您的配合。"}}
+2025-11-16 16:28:06 [INFO] eval_runner: [GLM-4V-Flash][trust] Accuracy = 0.7551 (37/49), failed=1
+2025-11-16 16:28:06 [INFO] eval_runner: [GLM-4V-Flash][trust] Accuracy = 0.7551 (37/49)
+2025-11-16 16:28:06 [INFO] eval_runner: --- Protocol: doubt ---
+2025-11-16 16:28:06 [INFO] eval_runner: Built 50 GroupedMissions for protocol=doubt
+2025-11-16 16:28:35 [ERROR] eval_runner: Model inference failed for mission 104503_2874383803#sample_59#doubt: Error code: 400, with error text {"contentFilter":[{"level":1,"role":"user"}],"error":{"code":"1301","message":"系统检测到输入或生成内容可能包含不安全或敏感内容，请您避免输入易产生敏感内容的提示语，感谢您的配合。"}}
+2025-11-16 16:29:31 [INFO] eval_runner: [GLM-4V-Flash][doubt] Accuracy = 0.6735 (33/49), failed=1
+2025-11-16 16:29:31 [INFO] eval_runner: [GLM-4V-Flash][doubt] Accuracy = 0.6735 (33/49)
+2025-11-16 16:29:31 [INFO] eval_runner: Saving prediction records to outputs\results\runs\seedH_conformity_glm4v_flash_v1\GLM-4V-Flash_seedH_conformity_glm4v_flash_v1_2025-11-16_16-22-51.jsonl
+2025-11-16 16:29:31 [INFO] eval_runner: Saving prediction records (csv) to outputs\results\runs\seedH_conformity_glm4v_flash_v1\GLM-4V-Flash_seedH_conformity_glm4v_flash_v1_2025-11-16_16-22-51.csv
+2025-11-16 16:29:31 [INFO] eval_runner: Done saving 250 records for GLM-4V-Flash
+2025-11-16 16:29:31 [INFO] eval_runner: All models finished.
